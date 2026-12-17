@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ApiCausacion.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Dtos/Dtos.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Tests/ApiCausacion.Tests/ApiCausacion.Tests.csproj" />
+</Solution>
